@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Образовательное пространство ПИШ ВГУ</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width initial-scale=1">
+    <link rel="stylesheet" href="node_modules/@shower/ribbon/styles/styles.css">
+    <style>
+        .shower {
+            --slide-ratio: calc(16 / 9);
+            --vsu-color: 39 53 105;
+            --color-blue: rgb(var(--vsu-color));
+            --color-tinted: rgba(var(--vsu-color) / 0.7);
+            --text-on-picture-color: rgb(var(--vsu-color));
+            --color-mark: rgb(var(--vsu-color))
+        }
+
+        .slide::after {
+            background-image: url(pictures/ribbon.svg);
+        }
+        
+        .slide h2 {
+            margin: 30px 0 0;
+            color: var(--text-on-picture-color);
+            text-align: left;
+            font-size: 70px;
+        }
+
+        .slide p {
+            margin: 10px 0 0;
+            text-align: left;
+            color: var(--text-on-picture-color);
+            font-style: italic;
+            font-size: 20px;
+        }
+
+        .slide p a {
+            color: var(--text-on-picture-color);
+        }
+
+        .slide .bold {
+            font-weight: bold;
+        }
+
+        .slide .mark {
+            color: var(--color-mark);
+        }
+    </style>
+</head>
+<body class="shower list">
+
+    <header class="caption">
+        <h1>Образовательное пространство ПИШ ВГУ</h1>
+        <p>13 ноября 2025 г.</p>
+    </header>
+
+    <section class="slide" id="cover">
+        <h2>Образовательное пространство ПИШ ВГУ</h2>
+        <p>Подробнее на <a href="https://aes.vsu.ru">https://aes.vsu.ru</a></p>
+        <figure>
+            <img class="cover" src="pictures/entrrance.png" alt="Чёрно-белая фотография, на которой небольшая площадь с людьми перед входом в двухэтажное здание со светло-серыми стенами, с большим козырьком.">
+            <figcaption class="copyright right white">
+                <a href="https://andreykolesnikov.com/">© Андрей Колесников и Александр Клюквин</a>
+            </figcaption>
+        </figure>
+        <a class="logo-link" href="https://vsu.ru" title="Официальный сайт ФГБОУ ВО «ВГУ»">
+            <img class="logo-image" src="pictures/vsu.svg" alt="" height="70px">
+        </a>
+        <style>
+            #cover .cover {
+                filter: grayscale(100%) opacity(0.2);
+            }
+
+            #cover .logo-link {
+                text-decoration: none;
+            }
+
+            #cover .logo-image {
+                position: absolute;
+                bottom: 70px;
+            }
+        </style>
+    </section>
+
+    <section class="slide" id="modern-2">
+        <h2>Передовые инженерные школы</h2>
+        <h3>Цель проекта</h3>
+        <p>Обеспечить высокопроизводительные экспортно-ориентированные секторы экономики страны квалифицированными кадрами.</p>
+        <p><a href="https://engineers2030.ru/">https://engineers2030.ru/</a></p>
+    </section>
+
+    <section class="slide" id="modern-4">
+        <h2>ПИШ ВГУ</h2>
+        <h3>Российская электроника, инфокоммуникации и радиосвязь</h3>
+        <div class="columns two">
+            <ul>
+                <li>Научная деятельность</li>
+                <li>Проекты, стажировки и практики</li>
+                <li>Уникальное оборудование</li>
+            </ul>
+            <ul>
+                <li>Классический университет</li>
+                <li>Взаимодействие с коллегами</li>
+                <li>Интересные инженерные задачи</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="slide" id="science-9">
+        <h2>Партнёры</h2>
+        <div class="grid">
+            <img src="pictures/intehros-ogo.svg" alt="Логотип Интехрос">
+            <img src="pictures/nict-logo.svg" alt="Логотип НИЦТ">
+            <img src="pictures/niet-logo.svg" alt="Логотип НИЭТ">
+            <img src="pictures/rif-ogo.svg" alt="Логотип РИФ">
+            <img src="pictures/sitronics-logo.svg" alt="Логотип Sitronics">
+            <img src="pictures/sozvezdie-logo.svg" alt="Логотип Концерна Созвездие">
+            <img src="pictures/vega-logo.svg" alt="Логотип Вега">
+            <img src="pictures/vzpps-ogo.svg" alt="Логотип ВЗПП-С">
+        </div>
+        <style>
+            #science-9 .grid {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            #science-9 img {
+                width: 180px;
+                height: auto;
+            }
+        </style>
+    </section>
+
+    <section class="slide" id="education-2">
+        <h2>Что требуют работодатели</h2>
+        <ol>
+            <li>Высокий уровень профессиональных компетенций</li>
+            <li>Способность выдержать высокую конкуренцию</li>
+            <li>Активная жизненная позиция и инициативность</li>
+            <li>Способность к постоянному обучению</li>
+            <li>Разносторонние знания и универсальность</li>
+            <li>Гибкость и адаптивность к условиям труда</li>
+            <li>Коммуникабельность и умение работать в команде</li>
+        </ol>
+    </section>
+
+    <section class="slide" id="education-3">
+        <h2>Фундаментальная подготовка</h2>
+        <p></p>
+        <div class="columns three">
+            <p>В аудиториях</p>
+            <p>Вне аудиторий</p>
+            <p>Вне университета</p>
+            <ul>
+                <li>Лекции</li>
+                <li>Лабораторные</li>
+                <li>Практические</li>
+                <li>Семинары</li>
+                <li>Курсовые</li>
+                <li>Практики</li>
+            </ul>
+            <ul>
+                <li>Стажировки</li>
+                <li>Проекты</li>
+                <li>Сертификация</li>
+                <li>ДПО</li>
+                <li>Наука</li>
+                <li>Актив</li>
+            </ul>
+            <ul>
+                <li>Работа</li>
+                <li>Общение</li>
+                <li>Школа</li>
+                <li>Инженерия</li>
+                <li>Турниры</li>
+                <li>Поездки</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="slide" id="education-4">
+        <h2>Инженерное мышление</h2>
+        <p></p>
+        <div class="columns three">
+            <p>Структура</p>
+            <p>Ограничения</p>
+            <p>Компромиссы</p>
+            <ul>
+                <li>Системный анализ</li>
+                <li>Математический аппарат</li>
+                <li>Критическое мышление</li>
+            </ul>
+            <ul>
+                <li>Искусство пренебречь</li>
+                <li>Опыт моделирования</li>
+                <li>Знание стандартов</li>
+            </ul>
+            <ul>
+                <li>Понимание потребностей</li>
+                <li>Понимание возможностей</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="slide" id="education-5">
+        <h2>Личностный рост</h2>
+        <p></p>
+        <div class="columns three">
+            <p>Организация деятельности</p>
+            <p>Формирование любопытства</p>
+            <p>Опытные и эрудированные коллеги</p>
+            <ul>
+                <li>Навыки планирования</li>
+                <li>Навыки ведения деятельности</li>
+            </ul>
+            <ul>
+                <li>Устойчивый интерес</li>
+                <li>Постоянное обучение</li>
+                <li>Конвергенция наук</li>
+            </ul>
+            <ul>
+                <li>Понимание людей</li>
+                <li>Работа в команде</li>
+                <li>Профессиональное сообщество</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="slide" id="education-6">
+        <h2>Обновление программ</h2>
+        <p></p>
+        <ul>
+            <li>Появление нового в науке или в практике</li>
+            <li>Формирование востребованной компетенции</li>
+            <li>Актуализация образовательной программы</li>
+            <li>Внедрение в обучение</li>
+        </ul>
+    </section>
+
+    <section class="slide" id="education-7">
+        <h2>Бакалавриат</h2>
+        <p></p>
+        <table>
+            <tbody>
+                <tr>
+                    <th scope="col">Направление подготовки / Доля в проф. комп.</th>
+                    <th>Инж.</th>
+                    <th>Мат.</th>
+                    <th>Физ.</th>
+                    <th>Инф.</th>
+                </tr>
+                <tr>
+                    <th class="mark">Информатика и вычислительная техника</th>
+                    <td>50%</td>
+                    <td>20%</td>
+                    <td>10%</td>
+                    <td>20%</td>
+                </tr>
+                <tr>
+                    <th class="mark">Инфокоммуникационные технологии и системы связи</th>
+                    <td>40%</td>
+                    <td>20%</td>
+                    <td>20%</td>
+                    <td>20%</td>
+                </tr>
+                <tr>
+                    <th class="mark">Радиофизика</th>
+                    <td>25%</td>
+                    <td>20%</td>
+                    <td>45%</td>
+                    <td>10%</td>
+                </tr>
+                <tr>
+                    <th class="mark">Мехатроника и робототехника</th>
+                    <td colspan="4">Подробнее на ПММ</td>
+                </tr>
+                <tr>
+                    <th class="mark">Информационные системы и технологии</th>
+                    <td colspan="4">Подробнее на ФКН</td>
+                </tr>
+            </tbody>
+        </table>
+        <style>
+            #education-7 th {
+                font-size: 22px;
+            }
+
+            #education-7 tr:first-child th {
+                text-align: center;
+            }
+
+            #education-7 tr:first-child th:first-child {
+                text-align: left;
+            }
+
+            #education-7 td {
+                font-size: 22px;
+                text-align: center;
+                width: 70px;
+            }
+        </style>
+    </section>
+
+    <section class="slide" id="education-8">
+        <h2>Бакалавриат</h2>
+        <p></p>
+        <table>
+            <tbody>
+                <tr>
+                    <th scope="col">Направление подготовки / Экзамены</th>
+                    <th>Рус.&nbsp;Яз.</th>
+                    <th class="underlined">Мат.</th>
+                    <th>Физ.</th>
+                    <th>Инф.</th>
+                </tr>
+                <tr>
+                    <th class="mark">Информатика и вычислительная техника</th>
+                    <td>+</td>
+                    <td>+</td>
+                    <td>+</td>
+                    <td>+</td>
+                </tr>
+                <tr>
+                    <th class="mark">Инфокоммуникационные технологии и системы связи</th>
+                    <td>+</td>
+                    <td>+</td>
+                    <td>+</td>
+                    <td>+</td>
+                </tr>
+                <tr>
+                    <th class="mark">Радиофизика</th>
+                    <td>+</td>
+                    <td>+</td>
+                    <td>+</td>
+                    <td>–</td>
+                </tr>
+                <tr>
+                    <th class="mark">Мехатроника и робототехника</th>
+                    <td>+</td>
+                    <td>+</td>
+                    <td>+</td>
+                    <td>+</td>
+                </tr>
+                <tr>
+                    <th class="mark">Информационные системы и технологии</th>
+                    <td>+</td>
+                    <td>+</td>
+                    <td>+</td>
+                    <td>+</td>
+                </tr>
+            </tbody>
+        </table>
+        <style>
+            #education-8 th {
+                font-size: 22px;
+            }
+
+            #education-8 tr:first-child th {
+                text-align: center;
+            }
+
+            #education-8 tr:first-child th:first-child {
+                text-align: left;
+            }
+
+            #education-8 td {
+                font-size: 22px;
+                text-align: center;
+                width: 70px;
+            }
+
+            #education-8 .underlined {
+                text-decoration: underline;
+            }
+        </style>
+    </section>
+
+    <section class="slide" id="education-9">
+        <h2>Бакалавриат</h2>
+        <p></p>
+        <table>
+            <tbody>
+                <tr>
+                    <th scope="col">Направление подготовки / КЦП</th>
+                    <th>2022</th>
+                    <th>2023</th>
+                    <th>2024</th>
+                    <th>2025</th>
+                </tr>
+                <tr>
+                    <th class="mark">Информатика и вычислительная техника</th>
+                    <td>30</td>
+                    <td>35</td>
+                    <td>38</td>
+                    <td>35</td>
+                </tr>
+                <tr>
+                    <th class="mark">Инфокоммуникационные технологии и системы связи</th>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>16</td>
+                </tr>
+                <tr>
+                    <th class="mark">Радиофизика</th>
+                    <td>80</td>
+                    <td>75</td>
+                    <td>52</td>
+                    <td>42</td>
+                </tr>
+                <tr>
+                    <th class="mark">Мехатроника и робототехника</th>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>—</td>
+                </tr>
+                <tr>
+                    <th class="mark">Информационные системы и технологии</th>
+                    <td>81</td>
+                    <td>89</td>
+                    <td>89</td>
+                    <td>99</td>
+                </tr>
+            </tbody>
+        </table>
+        <style>
+            #education-9 th {
+                font-size: 22px;
+            }
+
+            #education-9 tr:first-child th {
+                text-align: center;
+            }
+
+            #education-9 tr:first-child th:first-child {
+                text-align: left;
+            }
+
+            #education-9 td {
+                font-size: 22px;
+                text-align: center;
+                width: 70px;
+            }
+        </style>
+    </section>
+
+    <section class="slide" id="education-10">
+        <h2>Бакалавриат</h2>
+        <p></p>
+        <table>
+            <tbody>
+                <tr>
+                    <th scope="col">Направление подготовки / Проходные баллы</th>
+                    <th>2022</th>
+                    <th>2023</th>
+                    <th>2024</th>
+                    <th>2025</th>
+                </tr>
+                <tr>
+                    <th class="mark">Информатика и вычислительная техника</th>
+                    <td>213</td>
+                    <td>169</td>
+                    <td>186</td>
+                    <td>167</td>
+                </tr>
+                <tr>
+                    <th class="mark">Инфокоммуникационные технологии и системы связи</th>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>164</td>
+                </tr>
+                <tr>
+                    <th class="mark">Радиофизика</th>
+                    <td>135</td>
+                    <td>127</td>
+                    <td>143</td>
+                    <td>125</td>
+                </tr>
+                <tr>
+                    <th class="mark">Мехатроника и робототехника</th>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>—</td>
+                </tr>
+                <tr>
+                    <th class="mark">Информационные системы и технологии</th>
+                    <td>248</td>
+                    <td>232</td>
+                    <td>235</td>
+                    <td>214</td>
+                </tr>
+            </tbody>
+        </table>
+        <style>
+            #education-10 th {
+                font-size: 22px;
+            }
+
+            #education-10 tr:first-child th {
+                text-align: center;
+            }
+
+            #education-10 tr:first-child th:first-child {
+                text-align: left;
+            }
+
+            #education-10 td {
+                font-size: 22px;
+                text-align: center;
+                width: 70px;
+            }
+        </style>
+    </section>
+
+    <section class="slide" id="education-11">
+        <h2>Магистратура</h2>
+        <p></p>
+        <table>
+            <tbody>
+                <tr>
+                    <th scope="col">Направление подготовки</th>
+                </tr>
+                <tr>
+                    <th class="mark">Информатика и вычислительная техника</th>
+                </tr>
+                <tr>
+                    <th class="mark">Инфокоммуникационные технологии и системы связи</th>
+                </tr>
+                <tr>
+                    <th class="mark">Радиофизика (2)</th>
+                </tr>
+                <tr>
+                    <th class="mark">Фотоника и оптоинформатика</th>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="slide" id="final-1">
+        <h2>Контакты</h2>
+        <p></p>
+        <div class="columns two">
+            <article>
+                <img src="pictures/stepkin-qr.svg" alt="" height="120">
+                <h3>Степкин<br>Владислав<br>Андреевич</h3>
+                <p><a href="tel:+79204694530">+7 (920) 469-45-30</a><br><a href="mailto:stepkin@phys.vsu.ru">stepkin@phys.vsu.ru</a></p>
+            </article>
+            <article>
+                <img src="pictures/korovchenko-qr.svg" alt="" height="120">
+                <h3>Коровченко<br>Игорь<br>Сергеевич</h3>
+                <p><a href="tel:+79042121307">+7 (904) 212-13-07</a><br><a href="mailto:korovchenko@phys.vsu.ru">korovchenko@phys.vsu.ru</a></p>
+            </article>
+        </div>
+        <style>
+            #final-1 article {
+                display: grid;
+                grid-template: "qr info" "qr links";
+                grid-template-columns: min-content 1fr;
+                gap: 10px;
+            }
+
+            #final-1 article > img {
+                grid-area: qr;
+                padding: 15px;
+            }
+
+            #final-1 article > h3 {
+                grid-area: info;
+                margin: 0;
+                padding: 0;
+            }
+
+            #final-1 article > p {
+                grid-area: links;
+            }
+        </style>
+    </section>
+
+    <section class="slide" id="final-2">
+        <h2>Информация</h2>
+        <p></p>
+        <div class="columns three">
+            <article>
+                <img src="pictures/aes-qr.svg" alt="">
+            </article>
+            <article>
+                <img src="pictures/abitur-qr.svg" alt="">
+            </article>
+            <article>
+                <img src="pictures/this-qr.svg" alt="">
+            </article>
+        </div>
+        <style>
+            #final-2 article {
+                display: grid;
+                grid-template: "qr" "info";
+                grid-template-columns: 1fr;
+                justify-content: center;
+                align-items: center;
+            }
+
+            #final-2 img {
+                grid-area: qr;
+                padding: 15px;
+                width: 180px;
+            }
+
+            #final-2 h3 {
+                grid-area: info;
+                margin-block-start: 0px;
+                margin-block-end: 0px;
+                font-size: 1.15em;
+                line-height: 1.25;
+                width: min-content;
+            }
+            
+            #final-2 a {
+                width: min-content;
+                text-decoration: none;
+            }
+        </style>
+    </section>
+
+    <footer class="badge">
+        <a href="https://github.com/fine-solutions/aes-open-brief">Исходный код</a>
+    </footer>
+
+    <div class="progress"></div>
+
+    <script src="node_modules/@shower/core/dist/shower.js"></script>
+    <!-- Copyright © 2025 ПИШ ВГУ -->
+
+</body>
+</html>
